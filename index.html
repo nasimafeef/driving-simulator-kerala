@@ -189,11 +189,11 @@
 <div class="wrap">
 
   <header class="mast">
-    <p class="eyebrow">Eva Studios &middot; Android</p>
+    <p class="eyebrow">Eva Studios &middot; Android &amp; iOS</p>
     <h1>Driving Simulator Kerala Privacy Policy</h1>
     <p class="dates">
-      <span>Effective 22 September 2026</span>
-      <span>Applies to com.evastudios.vehiclesimulator</span>
+      <span>Effective 16 December 2026</span>
+      <span>Applies to com.evastudios.vehiclesimulator on Google Play and the App Store</span>
     </p>
   </header>
 
@@ -203,43 +203,59 @@
       <li>There are <strong>no accounts</strong>. You never give us an email address, phone number or password.</li>
       <li>The app requests <strong>no location, camera, microphone, contacts or photo permissions</strong>.</li>
       <li>We collect <strong>anonymous usage statistics</strong> through Google Firebase Analytics to see which features people actually use.</li>
-      <li><strong>Multiplayer is optional.</strong> It is the only part of the app that identifies you to anyone else, and only by a display name you choose.</li>
-      <li>The game shows <strong>advertisements through Google AdMob</strong>, which uses your device's advertising ID.</li>
+      <li><strong>Multiplayer and the race leaderboard</strong> are the only parts of the app that show anything about you to other people, and only a display name you choose.</li>
+      <li>The game shows <strong>advertisements through Google AdMob</strong>. On iPhone, ads use your advertising identifier only if you allow tracking.</li>
+      <li>Your progress is <strong>backed up to your own iCloud or Google Play Games account</strong>; we cannot read it.</li>
       <li>We <strong>do not sell your data</strong>.</li>
     </ul>
   </div>
 
   <h2>Who this covers</h2>
-  <p>This policy describes how Nasim Afeef K J (&ldquo;we&rdquo;) handles information in the Android game <strong>Driving Simulator Kerala</strong>, package <code>com.evastudios.vehiclesimulator</code>. It covers the app only, not any website or storefront that lists it.</p>
+  <p>This policy describes how Nasim Afeef K J (&ldquo;we&rdquo;) handles information in the game <strong>Driving Simulator Kerala</strong> for Android (Google Play) and iPhone (App Store), app identifier <code>com.evastudios.vehiclesimulator</code> on both. It covers the app only, not any website or storefront that lists it. Where the two versions differ, this page says so.</p>
 
   <h2>Usage statistics</h2>
-  <p>The app includes <strong>Google Firebase Analytics</strong>. It records how the game is used so we can tell which vehicles, control schemes and destinations people prefer, and where players get stuck. These records are tied to a randomly generated app instance identifier, not to you.</p>
+  <p>The app includes <strong>Google Firebase Analytics</strong>. It records how the game is used so we can tell which vehicles, missions and features people use, where players get stuck, and how well the game runs. These records are tied to a randomly generated app instance identifier, not to you.</p>
 
-  <p>Rather than describe this vaguely, here is every event the game sends:</p>
+  <p>Rather than describe this vaguely, here are the kinds of events the game sends:</p>
 
   <div class="scroll">
     <table>
       <caption>Events sent by the game</caption>
       <thead>
-        <tr><th scope="col">Event</th><th scope="col">Sent when</th><th scope="col">Detail included</th></tr>
+        <tr><th scope="col">Area</th><th scope="col">Sent when</th><th scope="col">Detail included</th></tr>
       </thead>
       <tbody>
-        <tr><td><code>screen_view</code></td><td>You open a menu or screen</td><td>Screen name</td></tr>
-        <tr><td><code>button_click</code></td><td>You tap a menu button</td><td>Button name</td></tr>
-        <tr><td><code>vehicle_select</code></td><td>You choose a vehicle</td><td>Vehicle name</td></tr>
-        <tr><td><code>control_mode</code></td><td>You change the steering controls</td><td>Control mode</td></tr>
-        <tr><td><code>source_select</code></td><td>You pick a starting point</td><td>In-game place name</td></tr>
-        <tr><td><code>destination_select</code></td><td>You pick a destination</td><td>In-game place name</td></tr>
-        <tr><td><code>fell_in_water</code></td><td>Your vehicle enters water</td><td>None</td></tr>
+        <tr><td>Screens and buttons</td><td>You open a screen or tap a menu button</td><td>Screen or button name</td></tr>
+        <tr><td>Driving and missions</td><td>You start a free drive, or start, finish, fail, restart or quit a mission</td><td>Mission, vehicle, result, time, medal</td></tr>
+        <tr><td>Vehicles and customising</td><td>You choose a vehicle, horn, skin, body-kit part or camera</td><td>Item name; whether a custom horn or image was used (not the file)</td></tr>
+        <tr><td>Coins and purchases</td><td>You earn or spend coins, or buy or restore a purchase</td><td>Amount, item or product id (never payment details)</td></tr>
+        <tr><td>Advertising</td><td>An ad is requested, shown, closed, skipped or rewarded</td><td>Ad type and placement</td></tr>
+        <tr><td>Cloud save</td><td>Your progress is backed up or restored</td><td>Result only</td></tr>
+        <tr><td>Downloads</td><td>A map or vehicle downloads or installs</td><td>Pack name, size, time taken, connection type</td></tr>
+        <tr><td>Multiplayer</td><td>You find, host or join a game, or a session ends</td><td>Result, player count, in-game district</td></tr>
+        <tr><td>Music player</td><td>You add, play or remove your own songs</td><td>Count and action (not song names or files)</td></tr>
+        <tr><td>Daily rewards, reminders, reviews</td><td>You claim a reward, open a reminder, or see the rating prompt</td><td>Day, result</td></tr>
+        <tr><td>Performance</td><td>Every few minutes while you play</td><td>Frame rate, graphics setting, device model and memory</td></tr>
       </tbody>
     </table>
   </div>
 
-  <p><strong>A note on &ldquo;place&rdquo;.</strong> The places in <code>source_select</code> and <code>destination_select</code> are towns inside the game&rsquo;s fictional map of Kerala. They are not your real-world location. The app has no access to GPS or any location sensor.</p>
+  <p><strong>A note on &ldquo;place&rdquo; and &ldquo;district&rdquo;.</strong> Places in these events are towns and districts inside the game&rsquo;s fictional map of Kerala. They are not your real-world location. The app has no access to GPS or any location sensor.</p>
 
-  <p>The game also stores two preferences against that anonymous identifier &mdash; your most recently used vehicle and your chosen control mode &mdash; so we can understand usage patterns across sessions.</p>
+  <p>The game also stores a few preferences against that anonymous identifier, such as whether you have Premium and whether reminders are on, so we can understand usage patterns across sessions.</p>
 
   <p>Separately, Firebase collects a standard set of technical details on its own: device model, operating system version, app version, language, an approximate region derived from your IP address, and session timing. Google&rsquo;s handling of this is described in the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security page</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+  <h2 id="cloud-save-anchor">Cloud save</h2>
+  <p>Your progress, coins, owned vehicles and purchases are backed up so you can continue on a new phone:</p>
+  <ul>
+    <li><strong>iPhone:</strong> in <strong>iCloud</strong>, through Game Center saved games, under your Apple Account.</li>
+    <li><strong>Android:</strong> in <strong>Google Play Games</strong> saved games, under your Google account.</li>
+  </ul>
+  <p>The backup is stored in your own account by Apple or Google. We have no copy and no way to read it. You can delete it from your iCloud or Google Play Games settings.</p>
+
+  <h2>Purchases</h2>
+  <p>Premium Pass and coin packs are sold through the <strong>App Store</strong> or <strong>Google Play</strong>, which handle payment. We never see your name, payment card or billing details; the store tells the game only which product was bought, so it can be delivered and restored.</p>
 
   <h2>Multiplayer</h2>
   <p>Multiplayer uses <strong>Epic Online Services</strong> from Epic Games. If you never open the multiplayer menu, none of this applies to you.</p>
@@ -251,62 +267,82 @@
   <p>You may enter a display name. If you do not, the game assigns one at random, such as <code>Driver4821</code>. This name is stored on your device in the game&rsquo;s settings file, and:</p>
   <ul>
     <li>appears above your vehicle to other players in the same session;</li>
-    <li>is listed publicly in the games list while you are hosting a public game.</li>
+    <li>is listed publicly in the games list while you are hosting a public game;</li>
+    <li>appears on the race leaderboard next to your times (see below).</li>
   </ul>
   <p>Because the name is shown to strangers, please do not use your real name or anything else you would not want a stranger to read. You can change it at any time from the multiplayer menu.</p>
 
+  <h3>Your custom horn and skins</h3>
+  <p>If you use your own horn sound or skin image, the file stays on your phone and is never sent to other players or to any server. In multiplayer the game shares only a short identifier of the file (a fingerprint calculated from it, which cannot be turned back into the sound or picture), so players who already have the same file on their own phone hear or see it; everyone else hears and sees the standard horn and skin.</p>
+
   <h3>Connecting players</h3>
   <p>Players connect to one another directly. To make that connection, Epic&rsquo;s service handles the network addresses of the participants, as any online game must. We do not store those addresses. Epic&rsquo;s handling is described in the <a href="https://www.epicgames.com/site/en-US/privacypolicy" target="_blank" rel="noopener">Epic Games Privacy Policy</a>.</p>
+
+  <h2>Race leaderboard</h2>
+  <p>When you finish a race, the game sends your <strong>display name</strong>, a <strong>random player identifier</strong> created by the game, the <strong>vehicle</strong> and your <strong>time</strong> to our leaderboard server (hosted on Cloudflare). The leaderboard is public: other players see the names and times. To have an entry removed, write to us with your display name and the race.</p>
+
+  <h2>Downloads and game services</h2>
+  <p>Maps and vehicles download from our content server, and the game asks our server for the current date for daily rewards. Both run on <strong>Cloudflare</strong>. Like any web server, they see your IP address for the duration of the request; we do not keep logs of it. Your own songs, videos, horns and skin images are never uploaded or sent to other players.</p>
 
   <h2>Advertising</h2>
   <p>The game shows ads supplied by <strong>Google AdMob</strong>. Two kinds appear:</p>
   <ul>
     <li><strong>Interstitials</strong> &mdash; a full-screen ad at certain points, such as starting or restarting a drive, or refuelling.</li>
-    <li><strong>Rewarded ads</strong> &mdash; optional. You choose to watch one in exchange for something in the game, currently an emergency refuel. Nothing is taken from you if you skip or close it.</li>
+    <li><strong>Rewarded ads</strong> &mdash; optional. You choose to watch one in exchange for something in the game, such as an emergency refuel or using a locked vehicle or body-kit part for a while. Nothing is taken from you if you skip or close it.</li>
   </ul>
+  <p>Premium Pass removes ads.</p>
+  <p>To select and measure ads, Google uses technical details such as your device type, operating system, coarse location derived from your IP address, and whether you interacted with an ad. We do not receive any of this; we only see aggregate reports such as how many ads were shown.</p>
 
-  <p>To select and measure ads, Google uses your device's <strong>advertising ID</strong>, a resettable identifier Android provides for this purpose, together with technical details such as your device type, operating system, coarse location derived from your IP address, and whether you interacted with an ad. We do not receive your advertising ID; it goes to Google, and we only see aggregate reports such as how many ads were shown.</p>
+  <h3>On iPhone</h3>
+  <p>Before ads use your device&rsquo;s advertising identifier (IDFA), iOS asks whether you allow the app to track you (App Tracking Transparency). If you choose <strong>Ask App Not to Track</strong>, the identifier is not shared and you still see ads, just less personalised ones. You can change this at any time in <strong>Settings &rarr; Privacy &amp; Security &rarr; Tracking</strong>. Where the law requires it (for example in the European Economic Area and the UK), Google&rsquo;s consent form is shown first.</p>
 
-  <p>Because the advertising SDK is present, the app declares these permissions in addition to the ones listed further down: <code>com.google.android.gms.permission.AD_ID</code>, the Android Privacy Sandbox permissions <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code> and <code>ACCESS_ADSERVICES_TOPICS</code>, and the Play install referrer service. These are declared by Google's advertising library, not by us.</p>
+  <h3>On Android</h3>
+  <p>Google uses your device&rsquo;s <strong>advertising ID</strong>, a resettable identifier Android provides for this purpose. Because the advertising library is present, the app declares <code>com.google.android.gms.permission.AD_ID</code>, the Android Privacy Sandbox permissions <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code> and <code>ACCESS_ADSERVICES_TOPICS</code>, and the Play install referrer service. These are declared by Google&rsquo;s advertising library, not by us. Android lets you reset or delete your advertising ID under Settings &rarr; Privacy &rarr; Ads (the exact path varies by manufacturer).</p>
 
-  <p><strong>You can limit this.</strong> Android lets you reset your advertising ID, or delete it entirely, under <em>Settings &rarr; Privacy &rarr; Ads</em> (the exact path varies by manufacturer). Deleting it stops apps receiving a stable identifier for advertising. Google's own description of how it handles advertising data is in the <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Privacy &amp; Terms page for partner sites and apps</a>.</p>
+  <p>Google&rsquo;s own description of how it handles advertising data is in the <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Privacy &amp; Terms page for partner sites and apps</a>.</p>
 
-  <h2>Kept only on your device</h2>
-  <p>Your display name, settings and game progress are saved in the app&rsquo;s own storage on your phone. They are not uploaded to us. Uninstalling the app deletes them.</p>
+  <h2>Reminders</h2>
+  <p>If you allow notifications, the game schedules reminders on your phone, for example when a daily reward is ready. They are created by the game itself; no notification server is involved and no information is sent to send them. You can turn them off in the game&rsquo;s settings or in your phone&rsquo;s settings.</p>
+
+  <h2>Kept on your device</h2>
+  <p>Your settings, control layout, display name, and the songs, videos, horns and images you add are saved in the app&rsquo;s own storage on your phone. Uninstalling the app deletes them. Your progress is also backed up as described under <a href="#cloud-save-anchor">Cloud save</a>.</p>
 
   <h2>What we do not do</h2>
   <ul>
     <li>We do not ask for, or have any way to obtain, your real-world location.</li>
-    <li>We do not access your camera, microphone, contacts, photos or files.</li>
+    <li>We do not access your camera, microphone or contacts. Songs, videos, horns and images are read only when you pick them yourself.</li>
     <li>We do not collect your name, email address, phone number or payment details.</li>
     <li>We do not sell or rent information to anyone.</li>
-    <li>We never receive your advertising ID ourselves, only aggregate ad reports from Google.</li>
+    <li>We never receive your advertising identifier ourselves, only aggregate ad reports from Google.</li>
   </ul>
-  <p>Beyond the advertising permissions listed above, the permissions the app declares are limited to what a networked game needs: internet and network state, keeping the screen awake, vibration, audio settings, and notifications.</p>
+  <p>On Android, beyond the advertising permissions listed above, the permissions the app declares are limited to what a networked game needs: internet and network state, keeping the screen awake, vibration, audio settings, notifications and in-app purchases. On iPhone, the app asks only for permission to track (for ads) and to send notifications; both are optional.</p>
 
   <h2>Children</h2>
-  <p>The game is not directed at children under 13, and we do not knowingly collect information from them. If you believe a child has provided information through the multiplayer display name, contact us at <a href="mailto:afeef.nasim@gmail.com">afeef.nasim@gmail.com</a> and we will remove it.</p>
+  <p>The game is not directed at children under 13, and we do not knowingly collect information from them. If you believe a child has provided information through a display name or the leaderboard, contact us at <a href="mailto:afeef.nasim@gmail.com">afeef.nasim@gmail.com</a> and we will remove it.</p>
 
   <h2>How long information is kept</h2>
-  <p>Ad-serving data is held by Google under its own retention rules; we have no copy of it. Analytics records are retained by Google under the retention setting on our Firebase project and are deleted automatically when that period elapses. Multiplayer sessions exist only while they are being played; once a session ends, its listing and its display names are gone.</p>
+  <p>Ad-serving data is held by Google under its own retention rules; we have no copy of it. Analytics records are retained by Google under the retention setting on our Firebase project and are deleted automatically when that period elapses. Multiplayer sessions exist only while they are being played; once a session ends, its listing, display names and shared file identifiers are gone. Leaderboard entries are kept until the leaderboard is reset or you ask us to remove them. Cloud saves stay in your iCloud or Google Play Games account until you delete them.</p>
 
   <h2>Your choices</h2>
   <ul>
-    <li><strong>Skip multiplayer.</strong> Playing single player sends nothing that identifies you to other people.</li>
+    <li><strong>Skip multiplayer and races.</strong> Playing free drive and other missions alone sends nothing that identifies you to other people.</li>
     <li><strong>Change your display name</strong> at any time from the multiplayer menu.</li>
-    <li><strong>Uninstall the app</strong> to delete everything stored on your device and end the Epic device association.</li>
-    <li><strong>Ask us.</strong> Write to <a href="mailto:afeef.nasim@gmail.com">afeef.nasim@gmail.com</a> to request deletion of analytics data associated with your installation. Please include the approximate date and time you first installed the game, as that is the only way we can identify anonymous records.</li>
+    <li><strong>Limit ad tracking:</strong> on iPhone in Settings &rarr; Privacy &amp; Security &rarr; Tracking; on Android under Settings &rarr; Privacy &rarr; Ads. Premium Pass removes ads altogether.</li>
+    <li><strong>Uninstall the app</strong> to delete everything stored on your device and end the Epic device association; delete the cloud save from your iCloud or Google Play Games settings.</li>
+    <li><strong>Ask us.</strong> Write to <a href="mailto:afeef.nasim@gmail.com">afeef.nasim@gmail.com</a> to remove a leaderboard entry or to request deletion of analytics data associated with your installation. For analytics, please include the approximate date and time you first installed the game, as that is the only way we can identify anonymous records.</li>
   </ul>
 
   <h2>Changes to this policy</h2>
-  <p>If we change what the game collects, we will update this page and move the effective date at the top. Material changes will also be noted in the app&rsquo;s store listing.</p>
+  <p>If we change what the game collects, we will update this page and move the effective date at the top. Material changes will also be noted in the app&rsquo;s store listings.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy or about your data: <a href="mailto:afeef.nasim@gmail.com">afeef.nasim@gmail.com</a>.</p>
 
   <footer>
-    <p><strong>Driving Simulator Kerala</strong> &mdash; Nasim Afeef K J</p>
-    <p>Last updated 22 September 2026.</p>
+    <p>Driving Simulator Kerala &mdash; Nasim Afeef K J</p>
+    <p>Last updated 16 December 2026.</p>
   </footer>
 
 </div>
+</body>
+</html>
